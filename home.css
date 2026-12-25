@@ -1,12 +1,12 @@
 body{
-    background-color: #FAF7F2;
-    color: #4E3B31;
+    background-color: #F7F8FC;
+    color: #3B426B;
     font-family: 'Georgia';
 }
 .navigation ul{
     padding: 0;
-    border: 2px solid #4E3B31;
-    background-color: #EFE7DC;
+    border: 2px solid #3B426B;
+    background-color: #E6E9F8;
     width: fit-content;
     list-style: none;    
     display: flex;
@@ -18,19 +18,19 @@ body{
 }
 .navigation li{
     padding: 15px 18px;
-    border-right: 2px solid #4E3B31;
+    border-right: 2px solid #3B426B;
     transition: background-color 0.25s ease;
 }
 #lastnav{
     border-right: none;
 }
 .navigation ul a{
-    color: #4E3B31;
+    color: #3B426B;
     text-decoration: none;
     letter-spacing: 0.5px;
 }
 .navigation li:hover{
-background-color: #DFD1C1;
+background-color: #D2D7F0;
 }
 
 
@@ -47,15 +47,21 @@ background-color: #DFD1C1;
     font-size: 17px;
     font-style: italic;
 }
-
+.logo img {
+width: 500px;
+margin-top: 45px;
+}
 .about{
     margin: 10px auto 50px;
     padding: 3px 35px;
     text-align: center;
-    border: 2px solid #4E3B31;
+    border: 2px solid #3B426B;
     border-radius: 3px;
+    background-color: #E6E9F8;
 }
-
+#question {
+text-decoration: underline;
+}
 .about h2{
     font-size: 26px;
     margin-bottom: 5px;
@@ -88,9 +94,9 @@ background-color: #DFD1C1;
 .options a{
     width: 280px; 
     padding: 14px 20px;
-    border: 2px solid #4E3B31;
-    background-color: #EFE7DC;
-    color: #4E3B31;
+    border: 2px solid #3B426B;
+    background-color: #E6E9F8;
+    color: #3B426B;
     text-decoration: none;
     border-radius: 30px;
     font-weight: bold;
@@ -98,14 +104,14 @@ background-color: #DFD1C1;
     transition: background-color 0.25 ease;
 }
 .options a:hover{
-    background-color: #DFD1C1;
+    background-color: #D2D7F0;
 }
 
 footer{
     text-align: center;
     padding: 20px;
     margin-top: 60px;
-    background-color: #EFE7DC;
-    border-top: 2px solid #4E3B31;
+    background-color: #E6E9F8;
+    border-top: 2px solid #3B426B;
     font-size: 14px;
 }
