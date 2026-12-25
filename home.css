@@ -1,0 +1,111 @@
+body{
+    background-color: #FAF7F2;
+    color: #4E3B31;
+    font-family: 'Georgia';
+}
+.navigation ul{
+    padding: 0;
+    border: 2px solid #4E3B31;
+    background-color: #EFE7DC;
+    width: fit-content;
+    list-style: none;    
+    display: flex;
+    justify-content: flex-start;
+    border-radius: 3px;
+    margin: 20px auto;
+  
+
+}
+.navigation li{
+    padding: 15px 18px;
+    border-right: 2px solid #4E3B31;
+    transition: background-color 0.25s ease;
+}
+#lastnav{
+    border-right: none;
+}
+.navigation ul a{
+    color: #4E3B31;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+.navigation li:hover{
+background-color: #DFD1C1;
+}
+
+
+.logo{
+    text-align: center;
+    padding: 90px 20px;
+}
+.logo h1{
+    font-size: 45px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+.logo p{
+    font-size: 17px;
+    font-style: italic;
+}
+
+.about{
+    margin: 10px auto 50px;
+    padding: 3px 35px;
+    text-align: center;
+    border: 2px solid #4E3B31;
+    border-radius: 3px;
+}
+
+.about h2{
+    font-size: 26px;
+    margin-bottom: 5px;
+
+}
+
+.about p{
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.explore{
+    text-align: center;
+    padding: 10px 20px 70px;
+}
+
+.explore h3{
+    font-size: 24px;
+    margin-bottom: 22px;
+
+}
+
+.options{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.options a{
+    width: 280px; 
+    padding: 14px 20px;
+    border: 2px solid #4E3B31;
+    background-color: #EFE7DC;
+    color: #4E3B31;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: background-color 0.25 ease;
+}
+.options a:hover{
+    background-color: #DFD1C1;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+    background-color: #EFE7DC;
+    border-top: 2px solid #4E3B31;
+    font-size: 14px;
+}
