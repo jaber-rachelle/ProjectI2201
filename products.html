@@ -4,9 +4,154 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="products.css">
-    <title>Document</title>
+    <title>MoonPetals - Products</title>
 </head>
 <body>
+
+    <nav>                                          <!--navbar-->
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="order.html">Order</a>
+    </nav>
+
+    <section class="intro">                        <!--title-->
+        <h1>Our Flower Collection</h1>
+        <p>Discover the perfect flowers for every occasion</p>
+
+    </section>
+
+    <div class="search">                                       <!--search bar-->
+        <input type="text" id="Search input" placeholder="Search Flowers...">
+        <button type="button">Search</button>
+    </div>
+
+    <div class="categories">                            <!--categories-->
+        <button type="button">All</button>
+        <button type="button">Roses</button>
+        <button type="Peonies">Peonies</button>
+        <button type="button">Iris</button>
+        <button type="button">Hydrogeas</button>
+        <button type="button">Orchids</button>
+        <button type="button">Ranunculus</button>
+        <button type="button">Calla Lilies</button>
+    </div>
+
+    <div class="color-filter">                        <!--Color Filter-->
+        <label for="color">Filter of Colors</label>
+        <select id="color">
+            <option value="all">All Colors</option>
+            <option value="red">Red</option>
+            <option value="pink">Pink</option>
+            <option value="white">White</option>
+            <option value="purple">Purple</option>
+            <option value="blue">Blue</option>
+            <option value="yellow">Yellow</option>
+            <option value="orange">Orange</option>
+            <option value="coral">Coral</option>
+        </select>
+    </div>
+    <div class="sort">
+        <label for="price">Price</label>                               <!--sort by price-->
+        <select id="sort">
+            <option value="default">Default</option>
+            <option value="low">Low to High</option>
+            <option value="high">High to Low</option>
+        </select>
+    </div>
+
+    <div class="products">
+        <div class="product">
+            <img src="images/red-roses.jpg">              <!--Roses-->
+            <h3>Red Roses</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/white-roses.jpg">
+            <h3>White roses</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/pink-roses.jpg">
+            <h3>Pink Roses</h3>
+            <button type="button">Add to Cart</button>
+
+
+            <img src="images/pink-tulip.jpg">
+            <h3>Pink Tulip</h3>
+            <button type="button">Add to Cart</button>        <!--Tulip-->
+            <img src="images/purple-tulip.jpg">
+            <h3>Purple Tulip</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/yellow-tulip.jpg">
+            <h3>Yellow Tulip</h3>
+            <button type="button">Add to Cart</button>
+
+            <img src="images/pink-peonies.jpg">                   <!--Peonies-->
+            <h3>Pink Peonies</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/white-peonies.jpg">
+            <h3>White Peonies</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/purple-peonies.jpg">
+            <h3>Purple Peonies</h3>
+            <button type="button">Add to Cart</button>
+
+            <img src="images/blue-iris.jpg">
+            <h3>Blue Iris</h3>
+            <button type="button">Add to Cart</button>       <!--Iris-->
+            <img src="images/purple-iris.jpg">
+            <h3>Purple Iris</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/white-iris.jpg">
+            <h3>White Tulip</h3>
+            <button type="button">Add to Cart</button>
+
+            <img src="images/blue-hydrangeas.jpg">               <!--Hydrangeas-->
+            <h3>Blue Hydrangeas</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/pink-hydrangeas.jpg">
+            <h3>Pink Hydrangeas</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/purple-hydrangeas.jpg">
+            <h3>Purple Hydrangeas</h3>
+            <button type="button">Add to Cart</button>
+
+            <img src="images/white-orchid.jpg">                <!--Orchid-->
+            <h3>White Orchid</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/pink-orchids.jpg">
+            <h3>Pink Orchids</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/purple-orchid.jpg">
+            <h3>Purple Orchid</h3>
+            <button type="button">Add to Cart</button>
+
+            <img src="images/pink-ranunculus.jpg">                 <!--Ranunculus-->
+            <h3>Pink Ranunculus</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/orange-ranunculus.jpg">
+            <h3>Orange Ranunculus</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/yellow-ranunculus.jpg">
+            <h3>Yellow Ranunculus</h3>
+            <button type="button">Add to Cart</button>
+
+            <img src="images/white-callalillies.jpg">            <!--Calla Lillies-->
+            <h3>White Calla Lillies</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/pink-callalillies.jpg">
+            <h3>Pink Calla Lillies</h3>
+            <button type="button">Add to Cart</button>
+            <img src="images/darkpurple-callalillies.jpg">
+            <h3>Dark Purple Calla Lillies</h3>
+            <button type="button">Add to Cart</button>
+            
+
+
+        </div>
+    </div>
+
+    <footer>                                               <!--footer-->
+        <h3>MoonPetals</h3>
+        <p>Flowers for every beautiful moment.</p>
+    </footer>
+
     <script src="products.js" type="text/javascript"></script>
 </body>
 </html>
