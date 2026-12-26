@@ -52,23 +52,23 @@ width: 500px;
 margin-top: 45px;
 }
 .about{
-    margin: 10px auto 50px;
+    margin: 5px auto 50px;
     padding: 3px 35px;
     text-align: center;
     border: 2px solid #3B426B;
     border-radius: 3px;
     background-color: #E6E9F8;
 }
-#question {
-text-decoration: underline;
+.about #question {
+font-weight: bold;
+margin-top: 20px;
 }
 .about h2{
     font-size: 26px;
-    margin-bottom: 5px;
-
 }
 
 .about p{
+    margin-top: 3px;
     font-size: 16px;
     margin-bottom: 8px;
 }
