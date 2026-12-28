@@ -2,16 +2,22 @@
 <html>
     <head>
     <title>orders</title>
+    <link rel="stylesheet" href="order.css"
     </head>
     <body>
+        
         <h1>
             Your bouquet awaits
         </h1>
+        <div class="box">
         <h2> Your flowers
         </h2>
         <p>total $0</p>
+        </div>
+    
+        <div class="box">
         <p class="darkpink">where should we bring them? </p>
-        <form action="" method="post" target="_blank">
+        <form action="" method="post">
             <lable for="name" class="block">Name</lable>
             <input type="text">
             <lable for="phone" class="block">Phone</lable>
@@ -23,14 +29,15 @@
             <lable for="card message" class="block">card message</lable>
             <input type="text">
             <lable for="payment" class="block">Payment</lable>
-            <lable for="cash on delivery">cash on delivery</lable>
-            <input type="radio">
-            <lable for="money transfer">Money transfer(we will call you)</lable>
-            <input type="radio">
-            <button type="submit">confirm order</button>
+            <lable for="cash on delivery" id="payment">cash on delivery</lable>
+            <input type="radio" name="pay">
+            <lable for="money transfer" id="payment" >Money transfer(we will call you)</lable>
+            <input type="radio" name="pay">
+            <button type="submit" class="block" id="payment">confirm order</button>
             
-        </form
-
-    </body>
+        </form>
+        </div>
+    
+ </body>
 
 </html>
