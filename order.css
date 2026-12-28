@@ -1,0 +1,57 @@
+body{
+    background:#fbe8ee;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:0;
+    text-align: center;
+    color:#4a1830;
+}
+.box{
+    border: 1px solid white;
+    margin:20px auto;
+    background-color:#fff9fb;
+    padding: 30px;
+    border-radius: 5px;
+    box-sizing: border-box;
+
+}
+div .block {
+    list-style-type: none;
+    display: list-item;
+    width: 100%;
+    margin-top: 20px;
+    text-align: left;
+}
+.box input:not([type="radio"]){
+    display: block;
+    width: 100%;
+    padding: 15px 5px;
+    margin-bottom: 15px;
+    border: none;
+    border-bottom: 1px solid rgb(98, 103, 8);
+    background: transparent;
+    box-sizing: border-box;
+
+
+}
+
+.darkpink{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #4a1830;
+    text-align: left;
+    
+}
+#payment{
+    display: list-item;
+    list-style-type: none;
+    border: 1px solid pink;
+    padding: 18px;
+    margin: 15px 0;
+    color: #4a1830;
+font-size: 17px;
+}
+.box button{
+    color: #4a1830;
+    background-color: #8f1f55;
+    text-align: center;
+}
